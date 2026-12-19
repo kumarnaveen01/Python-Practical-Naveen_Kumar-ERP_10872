@@ -1,11 +1,16 @@
-[students.csv](https://github.com/user-attachments/files/36595903/students.csv)Python-Practical-Naveen_Kumar-ERP_10872
+Python-Practical-Naveen_Kumar-ERP_10872
 ├── README.md
+
 ├── Unit_1/Question No: 1.1, Question No: 1.2  
+
 ├── Unit_2/Question No: 2.1, Question No: 2.2   
+
 ├── Unit_3/Question No: 3.1, Question No: 3.2  
+
 ├── Unit_4/Question No: 4.1, Question No: 4.2   
 (txt files)
-[report.txt](https://github.com/user-attachments/files/36595820/report.txt)===== SERVER LOG REPORT =====
+[report.txt](https://github.com/user-attachments/files/36595820/report.txt)
+===== SERVER LOG REPORT =====
 Total Lines: 20
 Total Words: 111
 Total Characters: 867
@@ -21,6 +26,7 @@ warning : 5
 server : 4
 
 (.csv files)
+[students.csv](https://github.com/user-attachments/files/36595903/students.csv)
 [Uploading studentID,Name,Branch,Score,Status
 1,Rahul,CSE,85,Pass
 2,Aman,IT,65,Pass
