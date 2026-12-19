@@ -1,4 +1,4 @@
-Python-Practical-Naveen_Kumar-ERP_10872
+[students.csv](https://github.com/user-attachments/files/36595903/students.csv)Python-Practical-Naveen_Kumar-ERP_10872
 ├── README.md
 ├── Unit_1/Question No: 1.1, Question No: 1.2  
 ├── Unit_2/Question No: 2.1, Question No: 2.2   
@@ -21,7 +21,7 @@ warning : 5
 server : 4
 
 (.csv files)
-[UploadiID,Name,Branch,Score,Status
+[Uploading studentID,Name,Branch,Score,Status
 1,Rahul,CSE,85,Pass
 2,Aman,IT,65,Pass
 3,Naveen,CSE,90,Pass
@@ -32,7 +32,8 @@ server : 4
 8,Neha,IT,95,Pass
 9,Amit,ECE,70,Pass
 10,Anjali,CSE,88,Pass
-ng students.csv…]()
+s.csv…]()
+
 
 (.json files)
 [students.json](https://github.com/user-attachments/files/36595827/students.json)
